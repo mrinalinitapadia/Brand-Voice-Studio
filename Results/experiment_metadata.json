@@ -1,0 +1,20 @@
+{
+  "dataset": "manifesta/brandvoice-marketing-briefs",
+  "data_file": "brandvoice_briefs.csv",
+  "base_model": "gpt2",
+  "seed": 42,
+  "eligible_rows": 1300,
+  "max_length": 192,
+  "train_rows": 985,
+  "validation_rows": 159,
+  "test_rows": 156,
+  "split_method": "brand-held-out",
+  "max_epochs_configured": 20,
+  "early_stopping_patience": 3,
+  "baseline_best_checkpoint": "./baseline_gpt2/checkpoint-620",
+  "baseline_best_validation_loss": 3.456954002380371,
+  "conditional_best_checkpoint": "./conditional_gpt2/checkpoint-620",
+  "conditional_best_validation_loss": 3.455489158630371,
+  "learning_rate": 2e-05,
+  "device": "cuda"
+}
