@@ -1,0 +1,21 @@
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Model weights
+conditional_gpt2/best/*.bin
+conditional_gpt2/best/*.safetensors
+
+# Training checkpoints and archives
+checkpoint-*/
+*.zip
+
+# Temporary files
+.DS_Store
+*.log
+.venv/
+venv/
